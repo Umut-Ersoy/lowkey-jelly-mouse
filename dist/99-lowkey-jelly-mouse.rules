@@ -1,0 +1,3 @@
+# Allow members of the `input` group to create virtual devices.
+# Only needed when running the daemon as a non-root user.
+KERNEL=="uinput", SUBSYSTEM=="misc", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"
