@@ -53,3 +53,8 @@ speeds `0, step, 2*step, ...` in units/ms at 1000 dpi; `step` is 0.001 to 1000.
   config is logged and the previous one stays active.
 - If the mouse disconnects, the virtual device stays alive and the daemon
   re-grabs the mouse when it comes back.
+
+## Development
+
+Architecture, conventions and testing notes for contributors (and AI agents)
+are in [docs/](docs/README.md).
